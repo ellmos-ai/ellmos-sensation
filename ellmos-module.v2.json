@@ -26,6 +26,11 @@
     "library",
     "cli"
   ],
+  "ui": {
+    "surfaces": [
+      "/sensation"
+    ]
+  },
   "state": {
     "ownership": "none",
     "location": "none"
